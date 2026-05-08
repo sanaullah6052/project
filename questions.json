@@ -1,0 +1,308 @@
+{
+    "easy": [
+        {
+            "q": "1+1 kitna hota hai?",
+            "opts": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Surya system mein kitne planets hain?",
+            "opts": [
+                "7",
+                "8",
+                "9",
+                "10"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Pani ka chemical formula kya hai?",
+            "opts": [
+                "CO2",
+                "H2O",
+                "O2",
+                "NaCl"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Pakistan ki capital kya hai?",
+            "opts": [
+                "Lahore",
+                "Karachi",
+                "Islamabad",
+                "Peshawar"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "Ek week mein kitne din hote hain?",
+            "opts": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "Duniya ka sabse bada ocean kaunsa hai?",
+            "opts": [
+                "Atlantic",
+                "Indian",
+                "Arctic",
+                "Pacific"
+            ],
+            "ans": 3
+        },
+        {
+            "q": "HTML ka full form kya hai?",
+            "opts": [
+                "Hyper Text Markup Language",
+                "High Text Making Language",
+                "Home Tool Markup Language",
+                "None"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "Quaid-e-Azam ka asli naam kya tha?",
+            "opts": [
+                "Liaquat Ali",
+                "Muhammad Ali Jinnah",
+                "Allama Iqbal",
+                "Sir Syed"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Ek saal mein kitne mahine hote hain?",
+            "opts": [
+                "10",
+                "11",
+                "12",
+                "13"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "whatis your age",
+            "opts": [
+                "23",
+                "24",
+                "25",
+                "20"
+            ],
+            "ans": 0
+        }
+    ],
+    "medium": [
+        {
+            "q": "DNA ka full form kya hai?",
+            "opts": [
+                "Deoxyribonucleic Acid",
+                "Digital Network Access",
+                "Dynamic Nucleic Acid",
+                "None"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "Python kis type ki language hai?",
+            "opts": [
+                "Compiled",
+                "Interpreted",
+                "Assembly",
+                "Machine"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Duniya mein sabse zyada boli jane wali language kaunsi hai?",
+            "opts": [
+                "English",
+                "Spanish",
+                "Mandarin Chinese",
+                "Hindi"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "CPU ka full form kya hai?",
+            "opts": [
+                "Central Processing Unit",
+                "Computer Power Unit",
+                "Core Processing Unit",
+                "None"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "Shakespeare ka mashhoor play kaunsa hai?",
+            "opts": [
+                "Hamlet",
+                "Macbeth",
+                "Romeo & Juliet",
+                "Sab"
+            ],
+            "ans": 3
+        },
+        {
+            "q": "Light ki speed kitni hai?",
+            "opts": [
+                "3x10^6 m\/s",
+                "3x10^8 m\/s",
+                "3x10^10 m\/s",
+                "None"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Periodic table mein sabse pehla element kaunsa hai?",
+            "opts": [
+                "Oxygen",
+                "Helium",
+                "Hydrogen",
+                "Carbon"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "WWW ka ijaad kisne kiya?",
+            "opts": [
+                "Bill Gates",
+                "Tim Berners-Lee",
+                "Steve Jobs",
+                "Elon Musk"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Quran mein total kitni Surahs hain?",
+            "opts": [
+                "110",
+                "112",
+                "114",
+                "116"
+            ],
+            "ans": 2
+        },
+        {
+            "q": "Pythagoras theorem kya hai?",
+            "opts": [
+                "a^2+b^2=c^2",
+                "a+b=c",
+                "axb=c^2",
+                "a^2-b^2=c"
+            ],
+            "ans": 0
+        }
+    ],
+    "hard": [
+        {
+            "q": "Quantum entanglement kia hota hai?",
+            "opts": [
+                "Particles share state regardless of distance",
+                "Particles collide",
+                "Particles disappear",
+                "None"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "Big Bang theory ke mutabiq universe ki umar kitni hai?",
+            "opts": [
+                "10 billion years",
+                "13.8 billion years",
+                "20 billion years",
+                "5 billion years"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Fibonacci sequence mein 10th number kya hai?",
+            "opts": [
+                "34",
+                "55",
+                "89",
+                "144"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "P vs NP problem kis field se related hai?",
+            "opts": [
+                "Physics",
+                "Computer Science",
+                "Chemistry",
+                "Biology"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Schrodinger's cat experiment kya sabit karta hai?",
+            "opts": [
+                "Cats are intelligent",
+                "Quantum superposition",
+                "Time travel",
+                "None"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Binary mein 255 decimal ko kaise likha jata hai?",
+            "opts": [
+                "11111110",
+                "11111111",
+                "10000000",
+                "11110000"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Higgs Boson ko kya kaha jata hai?",
+            "opts": [
+                "God Particle",
+                "Dark Particle",
+                "Mass Particle",
+                "Void Particle"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "RSA encryption kis principle par based hai?",
+            "opts": [
+                "Prime factorization",
+                "Quantum mechanics",
+                "Neural networks",
+                "Graph theory"
+            ],
+            "ans": 0
+        },
+        {
+            "q": "Human genome mein approx kitne genes hain?",
+            "opts": [
+                "10,000",
+                "20,000-25,000",
+                "50,000",
+                "100,000"
+            ],
+            "ans": 1
+        },
+        {
+            "q": "Turing test kya measure karta hai?",
+            "opts": [
+                "Computer speed",
+                "Machine intelligence",
+                "Memory capacity",
+                "Battery life"
+            ],
+            "ans": 1
+        }
+    ]
+}
